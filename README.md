@@ -28,6 +28,25 @@ S11 shows how much power the antenna sends back. Below -10 dB is a good match, w
 
 These are simulation estimates, not measurements. A good match does not prove that the antenna radiates well.
 
+## MSc thesis results (2021, 3 mm board)
+
+The original designs were simulated in Ansys HFSS, and the annular ring was built. These are the thesis results on the 3 mm board, for the four on/off states of the switches.
+
+![The annular ring as built, with its RF switches and bias lines](docs/msc_annular_ring_prototype.png)
+
+Best matches in HFSS (S11), including a third thesis design, a circular ring:
+
+| Antenna | Best matches (S11) |
+|---|---|
+| Annular ring | 4.89 GHz (-44.6 dB), 5.96 GHz (-33.1 dB), 11.93 GHz (-22.5 dB), 17.53 GHz (-33.3 dB), 20.95 GHz (-40.4 dB) |
+| Circular ring | 6.07 GHz (-30.2 dB), 9.21 GHz (-20.7 dB), 15.88 GHz (-34.1 dB), 18.60 GHz (-45.7 dB) |
+
+![HFSS S11 of the annular ring for the four switch states](docs/msc_annular_ring_s11_hfss.png)
+
+![HFSS S11 of the circular ring for the four switch states](docs/msc_circular_ring_s11_hfss.png)
+
+![HFSS surface current on the meander line, with the switches in red](docs/msc_meander_current_hfss.png)
+
 ## How thin can the board be?
 
 A simpler model of one ring at 8.2 GHz, on RT/duroid 5880:
@@ -89,7 +108,7 @@ python solver/to_s11.py run.csv results/ring_0p787mm_on.csv
 
 ## Next steps
 
-- Check both antennas in Ansys HFSS, with gain and efficiency.
+- Check both antennas on the 0.787 mm board in Ansys HFSS, with gain and efficiency.
 - Tune the ring for X-band on a 1.575 mm board.
 
 ## Author
