@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reconfigurable-satellite-antennas"
+version = "0.2.0"
+description = "Reconfigurable satellite antennas: annular ring and meander line"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Rehobot Bekele Buruso" }]
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["matplotlib", "pytest"]
+
+[tool.setuptools]
+packages = ["satantenna"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
